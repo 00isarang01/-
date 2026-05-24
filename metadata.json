@@ -1,0 +1,6 @@
+{
+  "name": "주식 매매 대시보드",
+  "description": "국내 주식 거래 내역을 로컬로 안전하게 기록하고, 배당금 관리 및 투자 일지를 분석하는 원스톱 개인 투자 대시보드입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
